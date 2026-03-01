@@ -1,0 +1,351 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    /* font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; */
+    /* position: relative; */
+    
+}
+
+
+.NAV-Bar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 999; 
+  background: white; 
+}
+
+
+.Navigation{
+    display: flex;
+    flex-direction: row;
+    /* border: 2px solid black; */
+    /* justify-content: center; */
+    align-items: center;
+    height: 120px;
+    /* margin-top: ; */
+    margin-bottom: -20px;
+    /* position: fixed; */
+    font-weight: bold;
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+
+/* delivery stores */
+
+.logo{
+    margin-left: 3em;
+}
+
+.Navigation .delivery-stores{
+    display: flex;
+    justify-content: center;
+    gap: 5px;        
+    align-items: center;
+}
+
+.Navigation .delivery-stores a{
+    text-decoration: none;
+    color: rgb(121, 115, 115);
+}
+
+.Navigation .delivery-stores .button-brown{
+    color: #6f3c2f;
+}
+
+.Navigation .delivery-stores input{
+    padding: 10px 40px;
+    font-size: larger;
+}
+
+
+/* login - profile */
+
+.Navigation .login-profile{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;    
+    margin-left: 4em;
+}
+
+.Navigation .login-profile a{
+    text-decoration: none;
+    color: rgb(121, 115, 115);
+}
+
+
+/* toggle button-brown */
+
+.toggle {
+  position: relative;
+  display: inline-block;
+  width: 60px;
+  height: 32px;
+}
+
+/* Hide the default checkbox */
+.toggle input {
+  opacity: 0;
+  width: 0;
+  height: 0;
+}
+
+/* Background of Switch */
+.slider {
+  position: absolute;
+  cursor: pointer;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: #5a3324; /* Brown color */
+  border-radius: 34px;
+  transition: 0.3s;
+}
+
+/* The circle */
+.slider:before {
+  position: absolute;
+  content: "";
+  height: 24px;
+  width: 24px;
+  left: 4px;
+  bottom: 4px;
+  background: white;
+  border-radius: 50%;
+  transition: 0.3s;
+}
+
+/* ON state */
+input:checked + .slider {
+  background: #81503b; /* Lighter brown when ON */
+}
+
+input:checked + .slider:before {
+  transform: translateX(28px);
+}
+
+
+.Main-section{
+  height: 60vh;
+  background-color: rgb(255, 255, 255);
+  /* margin-top: 2em; */
+}
+
+/*  Images  */
+
+.img-show {
+  margin-top: 6em;
+  position: relative;
+  width: 100%;  
+  height: 100px;
+}
+
+.img-show img {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+}
+
+.img-show .Image-1 {
+  opacity: 1;
+  animation: show 9s infinite;
+}
+.img-show .Image-2 {
+  opacity: 0;
+  animation: show 9s infinite;
+}
+.img-show .Image-3 {
+  opacity: 0;
+  animation: show 9s infinite;
+}
+
+/* delays in every image for animation */
+
+.img-show .Image-1 { animation-delay: 0s; }
+.img-show .Image-2 { animation-delay: 3s; }
+.img-show .Image-3 { animation-delay: 6s; }
+
+@keyframes show {
+  0%,33% { opacity: 1; }
+  34%,100% { opacity: 0; }
+}
+
+
+/*  ----------------------------- IMages Scroll ------------------ */
+
+.Container{
+
+    width: 100%;
+    overflow: hidden;
+    background-color: rgb(255, 233, 218);
+    padding: 20px;
+    margin-top: 15em;
+}
+
+.animation_track{
+    /* color: white; */
+    display: flex;
+    width: fit-content;
+    gap: 30px;
+    animation: scroll 18s linear infinite;
+}
+
+.card{
+    flex: 0 0 auto ;
+    width: 150px;
+    height: 200px;
+    align-items: center;
+    flex-direction: column;
+    display: flex;
+    justify-content: center;
+    color: rgb(0, 0, 0);
+    background-color: rgb(255, 255, 255);
+    font-size: 40px;
+    border-radius: 20px;
+    margin: 0 10px;
+}
+
+@keyframes scroll{
+    0%{
+        transform: translateX(0%);
+    }
+    100%{
+        transform: translateX(-50%);
+    }
+}
+
+.animation_track:hover{
+    animation-play-state: paused;
+}
+
+.animation_track2{
+    /* color: white; */
+    display: flex;
+    width: fit-content;
+    gap: 30px;
+    animation: scroll2 20s linear infinite;
+    animation-direction: reverse;
+}
+
+@keyframes scroll2{
+    0%{
+        transform: translateX(0);
+    }
+    100%{
+        transform: translateX(-50%);
+    }
+}
+
+.animation_track2:hover {
+    animation-play-state: paused;
+}
+
+/* ----------------------- Full Menu -------------------------- */
+
+
+.full-menu{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 5em;
+}
+
+.button-menu{
+  background-color: #5a3324;
+  padding: 16px 92px;
+  border-radius: 30px;
+  color: white;
+  font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+.full-menu a{
+  text-decoration: none;
+}
+
+/* ----------------------- Explore IMg ---------------------------- */
+
+#Explore-img img{
+  height: 100%;
+  width: 85%;
+  margin-left: 7em;
+  border-radius: 20px;
+  margin-top: 30px;
+}
+
+/* --------------------- Disclaimer --------------------------- */
+
+.disclaimer{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-top: 2em;
+  font-weight: bold;
+  font-size: small;
+  color: #666666;
+}
+
+/* ------------------- Footer ---------------------------------------- */
+
+footer{
+    background-color: rgb(58, 56, 56);
+    height: 400px;
+    
+    
+}
+#upp{
+    margin-top: 10px;
+    display: flex;
+    justify-content:space-evenly;
+    margin-bottom: 60px;
+}
+.foo{
+    color: aliceblue;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+.sub{
+    color: rgb(170, 168, 168);
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+.big{
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+#blank{
+    height: 50px;
+}
+#dot{
+    margin-top: 20px;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    gap: 20px;
+}
+#belo{
+    width: 50px;
+}
+#copyright{
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size:x-small;
+    color: aliceblue;
+    font-weight: bold;
+}
+#camp{
+    display: flex;
+    gap: 10px;
+}
+#smol{
+    margin: 10px;
+}
+
+/* ----------------------- FabIcon ---------------------------- */
+
+#fab-icon{
+  height: auto;
+  width: auto;
+}
